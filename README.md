@@ -1,4 +1,4 @@
-# 99 Group Academy — AI Employee Quiz Builder (`99-quiz-builder`)
+# 99 Group - AI Employee Quiz Builder (`99-quiz-builder`)
 
 An AI-powered employee training and knowledge assessment generator built for **99 Group (Rumah123 • 99.co)**. Designed for Learning & Development (L&D), Onboarding, and Sales/KPR Advisory teams, this application transforms PropTech topics or internal SOP briefs into interactive, scenario-based multiple-choice quizzes with instant scoring, rationales, and source citations.
 
